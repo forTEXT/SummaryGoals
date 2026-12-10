@@ -1,1 +1,0 @@
-"Frage 1: Welches Ziel hat Mrs. White?\nAntwort A: Geld erhalten\nAntwort B: Sohn zur\u00fcckerhalten\nAntwort C: Frau besch\u00fctzen\n\nFrage 2: Welches Ziel hat Mr. White zweimal genannt?\nAntwort A: Geld erhalten und Sohn zur\u00fcckholen\nAntwort B: Geld erhalten und Frau besch\u00fctzen\nAntwort C: Frau besch\u00fctzen"

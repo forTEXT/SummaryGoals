@@ -1,1 +1,0 @@
-"Frage 1: \nWelches ist das Ziel von Mary Jane?\nAntwort A: Ins Hotel fahren\nAntwort B: Schwestern mit Festessen helfen\nAntwort C: Aufbrechen\n\nFrage 2:\nWelches ist das Ziel der G\u00e4ste?\nAntwort A: Festessen veranstalten\nAntwort B: Ins Hotel fahren\nAntwort C: Aufbrechen"

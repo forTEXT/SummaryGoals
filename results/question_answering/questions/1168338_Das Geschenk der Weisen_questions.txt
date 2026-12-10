@@ -1,1 +1,0 @@
-"Frage 1: Was ist Dellas Ziel? \nAntwort A: Jim beschenken\nAntwort B: James beschenken\nAntwort C: Sich selbst beschenken\n\nFrage 2: Was ist Jims Ziel?\nAntwort A: Della ignorieren\nAntwort B: Della beschenken\nAntwort C: Sich selbst beschenken"

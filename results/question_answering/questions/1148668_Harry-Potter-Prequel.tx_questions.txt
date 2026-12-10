@@ -1,1 +1,0 @@
-"Frage 1: Welches Ziel haben die Muggel-Polizisten?\nAntwort A: Sich verteidigen\nAntwort B: Freunde verfolgen\nAntwort C: Vor Freunden fliehen\n\nFrage 2: Was tun die Freunde laut ihrer Beschreibung?\nAntwort A: Sie stellen anderen zur Rede\nAntwort B: Sie verfolgen M\u00e4nner\nAntwort C: Sie verteidigen sich"

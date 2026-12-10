@@ -1,1 +1,0 @@
-"Frage 1: \nWelches ist das Ziel von Josef K.?\nAntwort A: Auf den Mond zu fliegen\nAntwort B: Auf Grabh\u00fcgel zuzugehen\nAntwort C: Den Everest zu besteigen\n\nFrage 2:\nWie viele Ziele sind in der Liste aufgef\u00fchrt?\nAntwort A: 2\nAntwort B: 1\nAntwort C: 3"

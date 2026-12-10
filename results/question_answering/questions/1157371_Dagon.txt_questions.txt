@@ -1,1 +1,0 @@
-"Frage 1: \nWelches ist ein Ziel des Erz\u00e4hlers?\nAntwort A: Eine Insel entdecken\nAntwort B: Aus Gefangenschaft entkommen\nAntwort C: Ein neues Buch schreiben\n\nFrage 2:\nWas m\u00f6chte der Erz\u00e4hler bez\u00fcglich seiner Erlebnisse tun?\nAntwort A: Sie an die \u00d6ffentlichkeit bringen\nAntwort B: Erlebnisse verschweigen\nAntwort C: Sie in einem Film adaptieren"

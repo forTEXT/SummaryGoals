@@ -1,1 +1,0 @@
-"Frage 1: Welches Ziel hat die Figur \"Sau\"?\nAntwort A: Drachen aufziehen\nAntwort B: Ferkel anschauen\nAntwort C: Drache nicht ern\u00e4hren\n\nFrage 2: Was ist das Ziel der Figuren \"Geschwister \"?\nAntwort A: Drache ern\u00e4hren\nAntwort B: Ferkel anschauen und/oder Drachen aufziehen\nAntwort C: Sau besuchen"
