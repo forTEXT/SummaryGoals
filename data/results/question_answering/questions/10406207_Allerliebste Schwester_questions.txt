@@ -1,0 +1,1 @@
+"Frage 1: Welches Ziel hat Ylva-li?\nAntwort A: Abenteuer erleben\nAntwort B: Sich verstecken\nAntwort C: Barbro besuchen\n\nFrage 2: Wer m\u00f6chte Ylva-li besuchen?\nAntwort A: Zwillingsschwestern\nAntwort B: Barbro\nAntwort C: Ylva-li"
