@@ -14,14 +14,14 @@ This repository contains code, data and prompts for the paper "SummaryGoals: Usi
 
 ```
 ├── README.md
-├── code            	
-│   └── py	    				    <- python files used on a GPU server, requires ollama
-│   └── ipynb	    					<- jupyter notebooks used to further analyze data
-├── data				
-│   └── results		    		
-│		└── goal_extraction_LLMs	  <- goal extraction with LLMs
-│		└── goal_extraction_manual	<- manual analysis
-│		└── qualitative_evaluation	<- qualitative evaluation of the goal extraction with LLMs
-│		└── question_answering		  <- question answering evaluation
-└── prompts							    <- prompts used for goal extraction and evaluation
+├── code
+│   ├── py                          <- Python scripts (GPU server, needs Ollama)
+│   └── ipynb                       <- Jupyter notebooks for data analysis
+├── data
+│   ├── raw_data
+│   └── results
+│       ├── goal_extraction_LLMs    <- LLM goal extraction
+│       ├── goal_extraction_manual  <- Manual extraction
+│       └── question_answering      <- QA evaluation
+└── prompts                         <- Extraction and evaluation prompts
 ```
