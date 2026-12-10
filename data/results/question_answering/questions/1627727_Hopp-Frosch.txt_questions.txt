@@ -1,0 +1,1 @@
+"Frage 1: Welches Ziel hat der Hopp-Frosch?\nAntwort A: Den Frosch zum Narren machen\nAntwort B: Minister und K\u00f6nig ermorden\nAntwort C: Freund Qual ersparen\n\nFrage 2: Welches Ziel teilen zwei Figuren mit dem Namen \"K\u00f6nig\"?\nAntwort A: Schrecken erzeugen\nAntwort B: Frosch zum Narren machen oder Frosch zum Trinken zwingen\nAntwort C: Freund Qual ersparen"

@@ -1,0 +1,1 @@
+"Frage 1: Welches Ziel hat die Frau des Ogers?\nAntwort A: Br\u00fcder verspeisen\nAntwort B: Br\u00fcder besch\u00fctzen\nAntwort C: S\u00f6hne aussetzen\n\nFrage 2: Was wollen die Br\u00fcder tun?\nAntwort A: Mit dem D\u00e4umling zur\u00fcckkehren\nAntwort B: Fliehen\nAntwort C: Die Eltern besuchen"

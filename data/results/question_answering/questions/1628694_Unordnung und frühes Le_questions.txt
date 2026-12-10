@@ -1,0 +1,1 @@
+"Frage 1: Was ist das Ziel von Bert und Ingrid?\nAntwort A: Verschuldung historischer St\u00e4dte erforschen\nAntwort B: Streiche aus\u00fcben\nAntwort C: Bei Spaziergang Erlebnisse verarbeiten\n\nFrage 2: Was m\u00f6chte Lorchen mit Max erreichen?\nAntwort A: Ihn als Feind bek\u00e4mpfen\nAntwort B: Ihn als Bruder gewinnen\nAntwort C: Ihm eine Lektion erteilen"

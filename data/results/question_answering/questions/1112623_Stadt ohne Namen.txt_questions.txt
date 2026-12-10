@@ -1,0 +1,1 @@
+"Frage 1: Welches ist ein Ziel des Arch\u00e4ologen?\nAntwort A: Ratschl\u00e4ge von Einheimischen ignorieren\nAntwort B: Stadt erforschen\nAntwort C: Sch\u00e4tze im Tempel verstecken\n\nFrage 2: Welche Beschreibung entspricht einem Ziel des Arch\u00e4ologen?\nAntwort A: Den Abgrund erkunden\nAntwort B: Kreaturen identifizieren\nAntwort C: Den Tempel zerst\u00f6ren"
