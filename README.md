@@ -1,14 +1,14 @@
 # SummaryGoals: Using LLMs to Extract Character Goals from Narrative Summaries
 
-This repository contains code, data, and prompts for the paper "SummaryGoals: Using LLMs to Extract Character Goals from Narrative Summaries" published in the proceedings of CHR 2027: Computational Humanities Research Conference, 2027, Manchester, United Kingdom.
+This repository contains code, data and prompts for the paper "SummaryGoals: Using LLMs to Extract Character Goals from Narrative Summaries" presented at Computational Humanities Research 2027 in Manchester, United Kingdom.
 
 **Authors:** Julian Häußler, Evelyn Gius
 
 **Institution:** *fortext lab*, Technical University of Darmstadt, Germany
 
-Reference: Häußler, J., Gius, E. (2027). SummaryGoals: Using LLMs to Extract Character Goals from Narrative Summaries. CHR 2027: Computational Humanities Research Conference, January 5 – 8, 2027, Manchester, United Kingdom.
+**Reference:** Julian Häußler, and Evelyn Gius. "SummaryGoals: Using LLMs to Extract Character Goals from Narrative Summaries." In: *Computational Humanities Research 2027*, ed. by Evelyn Gius, Giovanni Colavizza, and Kaspar Beelen. Vol. 7. Anthology of Computers and the Humanities. 2027, 2313–2325. https://doi.org/10.63744/ZneaJKevGqeL.
 
-GitHub Repository: https://github.com/forTEXT/SummaryGoals
+**GitHub Repository:** https://github.com/forTEXT/SummaryGoals
 
 # Repository Contents
 
