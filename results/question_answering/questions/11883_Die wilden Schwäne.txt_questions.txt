@@ -1,0 +1,1 @@
+"Frage 1: Was ist das Ziel des K\u00f6nigs?\nAntwort A: Vor Hexe fliehen\nAntwort B: Schw\u00e4ne zur\u00fcckverwandeln\nAntwort C: Heiraten\n\nFrage 2: Was ist ein Ziel von Elisa?\nAntwort A: Heiraten\nAntwort B: Schw\u00e4ne zur\u00fcckverwandeln\nAntwort C: Ein Schloss bauen"

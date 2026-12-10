@@ -1,0 +1,1 @@
+"Frage 1: Welches Ziel hat Nick Adams?\nAntwort A: G\u00e4nge bedrohen\nAntwort B: Ole Andreson \u00fcberfallen\nAntwort C: Ole Andreson warnen\n\nFrage 2: Wer soll Ole Andreson \u00fcberfallen?\nAntwort A: Nick Adams\nAntwort B: Berufsverbrecher\nAntwort C: G\u00e4ste"

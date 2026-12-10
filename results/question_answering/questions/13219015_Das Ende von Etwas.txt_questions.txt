@@ -1,0 +1,1 @@
+"Frage 1: Was ist das Ziel von Paar?\nAntwort A: Freundin vorw\u00fcrfe machen\nAntwort B: Ort verlassen\nAntwort C: Angeln\n\nFrage 2: Wer m\u00f6chte den Ort verlassen?\nAntwort A: Nick Adams\nAntwort B: Marjorie\nAntwort C: Paar"

@@ -1,0 +1,1 @@
+"Frage 1: Welches Ziel hat die Figur \"Student\"?\nAntwort A: L\u00e4nge eines Berges erkl\u00e4ren\nAntwort B: Seminar schw\u00e4nzen\nAntwort C: Tunnel bauen\n\nFrage 2: Was m\u00f6chte der Student in Bezug auf den Tunnel erkl\u00e4ren?\nAntwort A: Die Breite des Tunnels\nAntwort B: Die Tiefe des Tunnels\nAntwort C: Die L\u00e4nge des Tunnels"

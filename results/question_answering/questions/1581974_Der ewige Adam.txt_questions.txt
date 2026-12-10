@@ -1,0 +1,1 @@
+"Frage 1: Welches Ziel hat die Figur \"Autor\"?\nAntwort A: Ursprung erforschen\nAntwort B: Vor Flut fliehen\nAntwort C: Ausgrabungen durchf\u00fchren\n\nFrage 2: Was ist das Ziel der Figur \"Kolonisten\"?\nAntwort A: Schrift entziffern\nAntwort B: \u00dcberleben\nAntwort C: Ursprung erforschen"
